@@ -15,6 +15,7 @@ The key early-completed functionality will include:
 
 Future functions:
 
+* syntax highlighting? May need to coordinate a way to automatically remove in Docassemble. Also, need to find a JS library to adapt.
 * Sync a template to the Docassemble playground
 * Connect to Docassemble API, pulling down function names and variable names
 * Generate a PDF preview? (using Docassemble API)
